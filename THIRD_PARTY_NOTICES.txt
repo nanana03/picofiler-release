@@ -25,8 +25,42 @@ PicoFiler には次の部品が含まれています。ライセンスの全文�
   ライセンス：Python Software Foundation License ほか（licenses\Python_LICENSE.txt。
     Python に含まれる部品のライセンスも同じファイルにあります）
 
+■ SQLite 3.50.4（★ランクの記録に使う・Python に付属）
+  ライセンス：パブリックドメイン（https://www.sqlite.org/copyright.html）
+
 ■ Pillow 12.3.0
   ライセンス：MIT-CMU（licenses\Pillow_LICENSE.txt）
+
+■ pi-heif 1.4.0（HEIC・HEIF の画像を読む部品）
+  ライセンス：BSD 3-Clause（licenses\pi-heif_LICENSE.txt）
+  Copyright (c) 2021-2026, Alexander Piskun and contributors.
+  pi-heif は次のライブラリを含みます（一覧＝licenses\pi-heif_LICENSES_bundled.txt。
+  ただし、その一覧に書かれている版は古く、実際に同梱している版は下のとおりです）。
+
+  ・libheif 1.23.0
+  ・libde265 1.1.1
+    ライセンス：GNU Lesser General Public License version 3（LGPLv3）
+      licenses\libheif-libde265_LGPL-3.0.txt と、その土台になる licenses\Qt-PySide6_GPL-3.0.txt
+    Copyright (c) struktur AG and contributors.
+    あなたが持つ権利（LGPLv3）：
+    ・この 2 つは、インストール先の _internal に独立した DLL（libheif-….dll・libde265-0-….dll）として
+      置いてあります。同じ版の互換のある、あなたが変更・再作成した DLL に差し替えて、PicoFiler を
+      動かすことができます。
+    ・変更せずに使っています。同梱している版の完全なソースコードは次の場所から入手できます。
+        https://github.com/nanana03/picofiler-oss-sources/releases/tag/picofiler-1.0.3
+          libheif-1.23.0.tar.gz
+          libde265-1.1.1.tar.gz
+      上記の場所から入手できない場合は、お問い合わせ（nanana03info@gmail.com）までご連絡ください。
+      本ソフトの最終の配布から少なくとも 3 年間、同じソースコードをお渡しします。
+
+  ・GCC の実行時ライブラリ（libgcc_s_seh-1・libstdc++-6・GCC 16.1.0／MSYS2 の MinGW-w64 で作られたもの）
+    ライセンス：GNU General Public License version 3 と GCC Runtime Library Exception 3.1
+      （licenses\Qt-PySide6_GPL-3.0.txt と licenses\GCC-Runtime-Library-Exception-3.1.txt。
+       この例外により、これらの実行時ライブラリを使うプログラムに GPL は及びません）
+    Copyright (C) Free Software Foundation, Inc.
+  ・libwinpthread-1（MinGW-w64）
+    ライセンス：MIT ライセンス、一部は BSD ライセンス（licenses\mingw-w64-winpthreads_COPYING.txt）
+    Copyright (c) 2011 mingw-w64 project. / (C) 2010 Lockless Inc.
 
 ■ pywin32 312
   ライセンス：Python Software Foundation License（licenses\pywin32_License.txt）
